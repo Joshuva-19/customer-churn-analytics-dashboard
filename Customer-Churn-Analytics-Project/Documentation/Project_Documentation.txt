@@ -1,0 +1,52 @@
+PROJECT DOCUMENTATION
+
+Project Name:
+Customer Churn & Retention Analytics Dashboard
+
+Problem Statement:
+Telecom companies often face customer churn, which impacts revenue and customer retention. The objective of this project is to analyze customer behavior and identify churn patterns using Power BI.
+
+Dataset Information:
+The dataset contains telecom customer information including:
+
+* Customer demographics
+* Contract details
+* Monthly charges
+* Payment methods
+* Tenure
+* Churn status
+
+Data Cleaning Performed:
+
+* Checked for null values
+* Corrected datatype inconsistencies
+* Created categorical Yes/No columns
+* Removed unnecessary errors
+
+DAX Measures Created:
+
+* Total Customers
+* Churned Customers
+* Active Customers
+* Churn Rate
+* Total Revenue
+* Revenue Lost
+
+Dashboard Components:
+
+* KPI cards
+* Contract churn analysis
+* Payment method analysis
+* Monthly charges comparison
+* Tenure analysis
+* Interactive slicers
+
+Business Insights:
+
+* Month-to-month contracts had higher churn rates
+* Customers with higher charges churned more frequently
+* Certain payment methods correlated with higher churn
+* Customer churn was more common during early tenure periods
+
+Conclusion:
+The dashboard provides business-friendly insights into customer churn behavior and helps support customer retention strategies.
